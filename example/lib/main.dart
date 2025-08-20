@@ -45,7 +45,14 @@ class _MyHomePageState extends State<MyHomePage> {
   List<int> animatingImageCountList = [0, 0, 0, 0, 0];
 
   ImageFireWorkManager imageFireWorkManager =
-      ImageFireWorkManager(animatingImageUriList: animatingImageUriList);
+      ImageFireWorkManager(
+    animatingImageUriList: animatingImageUriList,
+    imageShootingXScale: 5,
+    imageShootingYScale: 5,
+    imageFloatingXScale: 10,
+    imageFloatingYScale: -1,
+    imageLifetimeDurationSec: 2,
+  );
 
   void _addFireworkBomb(Offset generatePosition) {
     if (animatingImageCountList.where((x) => x != 0).isEmpty) {
